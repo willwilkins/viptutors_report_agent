@@ -1,0 +1,26 @@
+// Template JSON for generating a VIPTutors session report
+
+{
+    "Academic Potential": academic_potential, // The student's ability to understand and apply new concepts, think critically, and solve problems effectively. It considers the student's curiosity, adaptability, and willingness to learn, as well as their capacity to progress with guidance and practice.
+    "Communication": communication, // Evaluates the student's ability to express their thoughts, ideas, and understanding clearly and effectively. It considers their verbal and written communication skills, responsiveness to feedback, and ability to engage in meaningful discussions.
+    "Strengths and Weaknesses": strengths + weaknesses, // Provide a detailed summary of the student’s strengths (academic performance, communication, reasoning) and weaknesses (areas needing improvement). Include specific examples where possible.
+    "specific_things_to_work_on": { // List up to three specific areas where the student can improve upon, ideally with examples if given.
+        "#1": {
+            "Area":,
+            "Example":
+            },
+        "#2": {
+            "Area":,
+            "Example":
+        },
+        "#3": {
+            "Area":,
+            "Example":
+        },
+    "Suggested Resources": [ // Optional section to provide additional learning materials. Add as many as needed.
+        {
+            "Type": ,
+            "Details":
+        },
+    ]
+}
